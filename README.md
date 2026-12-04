@@ -2,7 +2,7 @@
 
 ## Equipo
 
-LLENAR: nombre del equipo (el mismo que pondrán en el formulario)
+Crudo
 
 ## Integrantes
 
@@ -10,7 +10,7 @@ LLENAR: nombre del equipo (el mismo que pondrán en el formulario)
 
 ## App en PartyRock
 
-LLENAR: pegar aquí la URL pública después de publicar y compartir la app
+[LLENAR: pegar aquí la URL pública después de publicar y compartir la app](https://partyrock.aws/u/DilanSanchez2004/O5_wGPnOnBid/Generador-de-Horarios-Universitarios-Inteligente)
 
 ## Problema
 
